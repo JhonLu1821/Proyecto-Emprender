@@ -1,0 +1,8 @@
+{
+  "name": "Improva",
+  "description": "Plataforma B2B integral para tiendas y distribuidoras con capacidades de IA avanzadas.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
